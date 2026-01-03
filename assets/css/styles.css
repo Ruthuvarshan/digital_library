@@ -1,0 +1,215 @@
+/* Custom styles for Digital Library */
+
+/* General styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Hero Section Styles */
+.bg-primary {
+    background-color: #0d6efd !important;
+}
+
+.feature-icon {
+    width: 64px;
+    height: 64px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Login Tab Styles */
+#loginTabs {
+    border-bottom: none;
+}
+
+#loginTabs .nav-link {
+    color: #6c757d;
+    font-weight: 500;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 0;
+}
+
+#loginTabs .nav-link.active {
+    color: #0d6efd;
+    background-color: transparent;
+    border-bottom: 2px solid #0d6efd;
+}
+
+#loginTabs .nav-link:hover:not(.active) {
+    color: #495057;
+}
+
+/* Book card styles */
+.book-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.book-cover {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.book-card:hover .book-cover {
+    transform: scale(1.05);
+}
+
+/* Dashboard styles */
+.dashboard-stat-card {
+    border-left: 4px solid;
+    transition: transform 0.3s;
+}
+
+.dashboard-stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-stat-card.primary {
+    border-left-color: #0d6efd;
+}
+
+.dashboard-stat-card.success {
+    border-left-color: #198754;
+}
+
+.dashboard-stat-card.warning {
+    border-left-color: #ffc107;
+}
+
+.dashboard-stat-card.danger {
+    border-left-color: #dc3545;
+}
+
+/* Login and Registration Forms */
+.auth-form {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.auth-form .card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Admin Dashboard */
+.sidebar {
+    min-height: calc(100vh - 56px);
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Book detail page */
+.book-detail-cover {
+    max-height: 400px;
+    object-fit: contain;
+}
+
+/* Custom pagination */
+.pagination .page-item.active .page-link {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: white;
+}
+
+.pagination .page-link {
+    color: #0d6efd;
+    border-radius: 4px;
+    margin: 0 2px;
+}
+
+.pagination .page-link:hover {
+    color: #0a58ca;
+    background-color: #f0f7ff;
+}
+
+/* Login Page Specific Styles */
+.form-control {
+    padding: 0.6rem 0.75rem;
+    border-radius: 3px;
+}
+
+.btn-primary {
+    padding: 0.6rem 0.75rem;
+    border-radius: 3px;
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.form-check-input {
+    border-color: #adb5bd;
+}
+
+.text-primary {
+    color: #0d6efd !important;
+    text-decoration: none;
+}
+
+.text-primary:hover {
+    text-decoration: underline;
+}
+
+/* Borrowed Books Page */
+.alert-info {
+    background-color: #e6f7ff;
+    border-color: #b3e5fc;
+    color: #0c5460;
+}
+
+/* Tab Navigation */
+.nav-tabs .nav-link {
+    color: #6c757d;
+    border: none;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    padding: 0.5rem 1rem;
+    margin-right: 1rem;
+    font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+    color: #0d6efd;
+    border-bottom: 2px solid #0d6efd;
+    background-color: transparent;
+}
+
+.nav-tabs .nav-link:hover:not(.active) {
+    border-color: transparent;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .book-cover {
+        height: 150px;
+    }
+    
+    .book-detail-cover {
+        max-height: 300px;
+    }
+}

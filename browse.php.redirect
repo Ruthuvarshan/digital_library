@@ -1,0 +1,15 @@
+<?php
+// filepath: c:\xampp\htdocs\digital_library\browse.php
+// Redirect users to the new location of browse.php in the user directory
+session_start();
+
+// Check if user is logged in, if not redirect to login page first
+if (!isset($_SESSION['user_id'])) {
+    header("Location: login.php");
+    exit();
+}
+
+// Redirect to new location in user module
+header("Location: user/browse.php");
+exit();
+?>
